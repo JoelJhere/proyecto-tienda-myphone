@@ -1,22 +1,22 @@
-#  MY PHONE — Sistema Web POS, Gestión de Taller y Analítica IA
+# 📱 MY PHONE — Sistema Web POS, Gestión de Taller y Analítica IA
 
 Sistema web Full-Stack diseñado e implementado para **MY PHONE Servicio Técnico**. La plataforma digitaliza y centraliza las operaciones de Punto de Venta (POS), control de inventario, seguimiento de reparaciones en taller técnico y análisis gerencial asistido por Inteligencia Artificial (Text-to-SQL).
 
 ---
 
-##  Características Principales
+## 🚀 Características Principales
 
-*   ** Seguridad y Roles:** Autenticación basada en JWT y middlewares de autorización para proteger rutas según el perfil de usuario.
-*   ** Punto de Venta (POS):** Carrito de compras dinámico, cálculo de totales en tiempo real, descuento automático de inventario y generación de comprobantes.
-*   ** Gestión de Taller Técnico:** Seguimiento completo del ciclo de vida de equipos en reparación (recepción, diagnóstico, estado actual y entrega).
-*   ** Control de Inventario:** Administración de productos y repuestos con alertas de stock crítico.
-*   ** Dashboard Analítico e Historial:** Panel de indicadores clave de negocio (KPIs), historial de ventas con filtros y exportación de datos.
-*   ** Asistente IA (Text-to-SQL):** Chat inteligente que permite consultar métricas de ventas y taller en lenguaje natural, traduciendo las preguntas a consultas SQL seguras de solo lectura.
-*   ** Backups Automatizados:** Script integrado en Node.js para el respaldo programado de la base de datos MySQL.
+*   **🔐 Seguridad y Roles:** Autenticación basada en JWT y middlewares de autorización para proteger rutas según el perfil de usuario.
+*   **🛒 Punto de Venta (POS):** Carrito de compras dinámico, cálculo de totales en tiempo real, descuento automático de inventario y generación de comprobantes.
+*   **🔧 Gestión de Taller Técnico:** Seguimiento completo del ciclo de vida de equipos en reparación (recepción, diagnóstico, estado actual y entrega).
+*   **📦 Control de Inventario:** Administración de productos y repuestos con alertas de stock crítico.
+*   **📊 Dashboard Analítico e Historial:** Panel de indicadores clave de negocio (KPIs), historial de ventas con filtros y exportación de datos.
+*   **🤖 Asistente IA (Text-to-SQL):** Chat inteligente que permite consultar métricas de ventas y taller en lenguaje natural, traduciendo las preguntas a consultas SQL seguras de solo lectura.
+*   **💾 Backups Automatizados:** Script integrado en Node.js para el respaldo programado de la base de datos MySQL.
 
 ---
 
-##  Stack Tecnológico
+## 🛠️ Stack Tecnológico
 
 | Capa | Tecnologías |
 | :--- | :--- |
@@ -28,7 +28,7 @@ Sistema web Full-Stack diseñado e implementado para **MY PHONE Servicio Técnic
 
 ---
 
-##  Estructura del Proyecto
+## 📂 Estructura del Proyecto
 
 ```text
 my-phone-system/
@@ -57,7 +57,7 @@ my-phone-system/
 
 ---
 
-##  Instalación y Configuración Local
+## ⚙️ Instalación y Configuración Local
 
 ### Prerrequisitos
 *   Node.js (v18 o superior)
